@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\bin\Debug\net8.0\varr, dynamicс, objecсt.exe
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\bin\Debug\net8.0\varr, dynamicс, objecсt.deps.json
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\bin\Debug\net8.0\varr, dynamicс, objecсt.runtimeconfig.json
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\bin\Debug\net8.0\varr, dynamicс, objecсt.dll
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\bin\Debug\net8.0\varr, dynamicс, objecсt.pdb
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.AssemblyInfo.cs
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.dll
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\refint\varr, dynamicс, objecсt.dll
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.pdb
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\varr, dynamicс, objecсt.genruntimeconfig.cache
+C:\Users\HP\Desktop\OOP\HW6\var, dynamic, object\obj\Debug\net8.0\ref\varr, dynamicс, objecсt.dll

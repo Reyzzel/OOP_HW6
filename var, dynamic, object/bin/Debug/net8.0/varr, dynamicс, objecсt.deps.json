@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "varr, dynamicс, objecсt/1.0.0": {
+        "runtime": {
+          "varr, dynamicс, objecсt.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "varr, dynamicс, objecсt/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
